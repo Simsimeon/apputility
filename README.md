@@ -1,50 +1,33 @@
-# Welcome to your Expo app 👋
+Project Overview
+App-utility is a modern, high-performance mobile application built with React Native and Expo. It serves as a "swiss-army-knife" platform, providing users with essential daily tools including a comprehensive unit converter, a productivity-focused note-taking system, and a precise stopwatch.
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Core Features
+1. Multi-Tool Dashboard
+The home screen serves as a central hub. It features a premium, grid-based layout where each tool is represented by high-contrast cards with unique accent colors and haptic-ready interactions.
 
-## Get started
+2. Conversion Suite
+The app includes dedicated conversion modules for:
 
-1. Install dependencies
+Length: (mm, cm, m, km, in, ft, mi)
+Temperature: (Celsius, Fahrenheit, Kelvin)
+Currency: (International exchange rates)
+Weight: (kg, lb, g, oz, stone) These tools are built using modular components located in component/convertionutility/, ensuring consistent logic and UI across different unit types.
+3. Productivity Tools
+Notes Tool: A full-featured note-taking interface that allows users to capture ideas on the go. It utilizes AsyncStorage for local data persistence.
+Precision Stopwatch: A timing utility supporting lap times and visual progress tracking, optimized with react-native-reanimated for smooth performance.
+Technical Stack
+Framework: Expo SDK 54 (React Native 0.81) using the New Architecture.
+Routing: expo-router for file-based navigation, implementing a nested structure with bottom tabs.
+Styling: A custom, modular CSS-in-JS system found in the /styles directory. It uses a sleek dark-theme palette (Deep Slate/Navy) with "Glassmorphism" design elements.
+UX Enhancements:
+expo-haptics: Provides physical feedback for button presses.
+react-native-reanimated: Powers fluid UI transitions and timer animations.
+@expo/vector-icons: Integrated iconography from Ionicons and Material systems
 
-   ```bash
-   npm install
-   ```
 
-2. Start the app
 
-   ```bash
-   npx expo start
-   ```
 
-In the output, you'll find options to open the app in a
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
 
-## Get a fresh project
 
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.

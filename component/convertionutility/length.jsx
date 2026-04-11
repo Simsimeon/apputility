@@ -11,19 +11,10 @@ import {
     View
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { UNITS } from '../../constant/data';
 import { styles } from '../../styles/length.styles';
 import Safescreen from '../safeScreenArea';
 
-const UNITS = [
-    { key: 'mm', label: 'Millimeter', symbol: 'mm', toMeters: 0.001 },
-    { key: 'cm', label: 'Centimeter', symbol: 'cm', toMeters: 0.01 },
-    { key: 'm', label: 'Meter', symbol: 'm', toMeters: 1 },
-    { key: 'km', label: 'Kilometer', symbol: 'km', toMeters: 1000 },
-    { key: 'in', label: 'Inch', symbol: 'in', toMeters: 0.0254 },
-    { key: 'ft', label: 'Foot', symbol: 'ft', toMeters: 0.3048 },
-    { key: 'yd', label: 'Yard', symbol: 'yd', toMeters: 0.9144 },
-    { key: 'mi', label: 'Mile', symbol: 'mi', toMeters: 1609.344 },
-];
 
 const convertLength = (val, from, to) => {
     const v = parseFloat(val);

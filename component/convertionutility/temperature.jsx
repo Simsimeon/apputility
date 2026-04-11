@@ -12,14 +12,11 @@ import {
     View
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { TempUNITS as UNITS } from '../../constant/data';
 import { styles } from '../../styles/temperature.styles';
 import Safescreen from '../safeScreenArea';
 
-const UNITS = [
-    { key: 'celsius', label: 'Celsius', symbol: '°C', icon: '🌡️' },
-    { key: 'fahrenheit', label: 'Fahrenheit', symbol: '°F', icon: '🔥' },
-    { key: 'kelvin', label: 'Kelvin', symbol: 'K', icon: '❄️' },
-];
+
 
 // Local conversion so the converter works offline / instantly
 const convertLocal = (val, from, to) => {

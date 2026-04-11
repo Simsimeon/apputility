@@ -15,20 +15,11 @@ import {
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Safescreen from '../../component/safeScreenArea';
+import { COLORS } from '../../constant/data';
 import { styles } from '../../styles/note.styles';
-
 const STORAGE_KEY = '@notes_data';
 
-const COLORS = [
-    '#818CF8', // indigo
-    '#FB923C', // orange
-    '#22D3EE', // cyan
-    '#A78BFA', // purple
-    '#4ADE80', // green
-    '#F472B6', // pink
-    '#FBBF24', // amber
-    '#F87171', // red
-];
+
 
 const formatDate = (ts) => {
     const d = new Date(ts);

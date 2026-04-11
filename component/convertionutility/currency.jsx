@@ -13,25 +13,9 @@ import {
 } from 'react-native';
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import Safescreen from '../../component/safeScreenArea';
+import { CURRENCIES } from '../../constant/data';
 import { styles } from '../../styles/currency.styles';
 
-const CURRENCIES = [
-    { code: 'USD', name: 'US Dollar', flag: '🇺🇸' },
-    { code: 'EUR', name: 'Euro', flag: '🇪🇺' },
-    { code: 'GBP', name: 'British Pound', flag: '🇬🇧' },
-    { code: 'INR', name: 'Indian Rupee', flag: '🇮🇳' },
-    { code: 'JPY', name: 'Japanese Yen', flag: '🇯🇵' },
-    { code: 'CAD', name: 'Canadian Dollar', flag: '🇨🇦' },
-    { code: 'AUD', name: 'Australian Dollar', flag: '🇦🇺' },
-    { code: 'CHF', name: 'Swiss Franc', flag: '🇨🇭' },
-    { code: 'CNY', name: 'Chinese Yuan', flag: '🇨🇳' },
-    { code: 'HKD', name: 'Hong Kong Dollar', flag: '🇭🇰' },
-    { code: 'NZD', name: 'New Zealand Dollar', flag: '🇳🇿' },
-    { code: 'SEK', name: 'Swedish Krona', flag: '🇸🇪' },
-    { code: 'SGD', name: 'Singapore Dollar', flag: '🇸🇬' },
-    { code: 'ZAR', name: 'South African Rand', flag: '🇿🇦' },
-    // { code: 'NGN', name: 'Nigerian Naira', flag: '🇳🇬' },
-];
 
 const CurrencyConverter = () => {
     const [amount, setAmount] = useState('1');

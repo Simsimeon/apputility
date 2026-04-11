@@ -11,19 +11,11 @@ import {
     View,
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { WeightUNITS as UNITS } from '../../constant/data';
 import { styles } from '../../styles/weight.styles';
 import Safescreen from '../safeScreenArea';
 
-const UNITS = [
-    { key: 'kg', label: 'Kilogram', symbol: 'kg', toKg: 1 },
-    { key: 'g', label: 'Gram', symbol: 'g', toKg: 0.001 },
-    { key: 'mg', label: 'Milligram', symbol: 'mg', toKg: 0.000001 },
-    { key: 't', label: 'Metric Ton', symbol: 't', toKg: 1000 },
-    { key: 'lb', label: 'Pound', symbol: 'lb', toKg: 0.45359237 },
-    { key: 'oz', label: 'Ounce', symbol: 'oz', toKg: 0.0283495 },
-    { key: 'st', label: 'Stone', symbol: 'st', toKg: 6.35029 },
-    { key: 'ton', label: 'US Ton', symbol: 'ton', toKg: 907.18474 },
-];
+
 
 const convertWeight = (val, from, to) => {
     const v = parseFloat(val);

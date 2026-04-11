@@ -111,7 +111,7 @@ const CurrencyConverter = () => {
                 contentContainerStyle={{ paddingBottom: insets.bottom + 80 }}
             >
                 <StatusBar barStyle="light-content" />
-                <TouchableOpacity onPress={() => router.back()} style={{ marginTop: 20 }}>
+                <TouchableOpacity onPress={() => router.back()} style={{ marginTop: 20, marginLeft: 1 }}>
                     <Ionicons name="arrow-back" size={24} color="#94A3B8" />
                 </TouchableOpacity>
                 {/* Header */}

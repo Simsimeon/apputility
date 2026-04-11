@@ -101,7 +101,7 @@ const TemperatureConverter = () => {
                 contentContainerStyle={{ paddingBottom: insets.bottom + 80 }}
                 keyboardShouldPersistTaps="handled"
             >
-                <TouchableOpacity onPress={() => router.back()} style={{ marginTop: 20 }}>
+                <TouchableOpacity onPress={() => router.back()} style={{ marginTop: 20, marginLeft: 1 }}>
                     <Ionicons name="arrow-back" size={24} color="#94A3B8" />
                 </TouchableOpacity>
                 <StatusBar barStyle="light-content" />
@@ -205,11 +205,7 @@ const TemperatureConverter = () => {
                                 </View>
                             </View>
 
-                            {/* {FORMULAS[formulaKey] && (
-                                <View style={styles.formulaPill}>
-                                    <Text style={styles.formulaText}>{FORMULAS[formulaKey]}</Text>
-                                </View>
-                            )} */}
+
                         </View>
                     ) : (
                         <Text style={styles.placeholder}>Enter a temperature to convert</Text>

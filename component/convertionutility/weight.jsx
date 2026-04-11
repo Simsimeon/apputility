@@ -108,7 +108,7 @@ const WeightConverter = () => {
                 keyboardShouldPersistTaps="handled"
             >
                 <StatusBar barStyle="light-content" />
-                <TouchableOpacity onPress={() => router.back()} style={{ marginLeft: 20, marginTop: 20 }}>
+                <TouchableOpacity onPress={() => router.back()} style={{ marginLeft: 1, marginTop: 20 }}>
                     <Ionicons name="arrow-back" size={24} color="#94A3B8" />
                 </TouchableOpacity>
                 {/* ── Header ── */}

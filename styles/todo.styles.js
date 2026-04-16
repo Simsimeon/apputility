@@ -1,0 +1,175 @@
+import { StyleSheet } from "react-native";
+
+export const styles = StyleSheet.create({
+    container: {
+        flex: 1,
+        backgroundColor: '#0F172A', // Slate 900
+    },
+    header: {
+        paddingHorizontal: 24,
+        paddingTop: 20,
+        paddingBottom: 10,
+        flexDirection: 'row',
+        justifyContent: 'space-between',
+        alignItems: 'center',
+    },
+    title: {
+        fontSize: 32,
+        fontWeight: '800',
+        color: '#F8FAFC',
+        letterSpacing: -0.5,
+    },
+    subtitle: {
+        fontSize: 14,
+        color: '#94A3B8',
+        marginTop: 4,
+        fontWeight: '500',
+    },
+    clearBtn: {
+        paddingVertical: 8,
+        paddingHorizontal: 12,
+        borderRadius: 12,
+        backgroundColor: 'rgba(248, 113, 113, 0.1)',
+    },
+    clearBtnText: {
+        color: '#F87171',
+        fontWeight: '600',
+        fontSize: 12,
+    },
+    filterContainer: {
+        flexDirection: 'row',
+        paddingHorizontal: 24,
+        marginVertical: 16,
+        gap: 8,
+    },
+    filterBtn: {
+        paddingVertical: 6,
+        paddingHorizontal: 16,
+        borderRadius: 20,
+        backgroundColor: '#1E293B',
+        borderWidth: 1,
+        borderColor: '#334155',
+    },
+    filterBtnActive: {
+        backgroundColor: '#818CF8', // Indigo 400
+        borderColor: '#818CF8',
+    },
+    filterText: {
+        color: '#94A3B8',
+        fontWeight: '600',
+        fontSize: 13,
+    },
+    filterTextActive: {
+        color: '#FFFFFF',
+    },
+    listContent: {
+        paddingHorizontal: 24,
+        paddingBottom: 20,
+    },
+    todoItem: {
+        backgroundColor: '#1E293B',
+        padding: 16,
+        borderRadius: 16,
+        flexDirection: 'row',
+        alignItems: 'center',
+        justifyContent: 'space-between',
+        marginBottom: 12,
+        borderWidth: 1,
+        borderColor: 'rgba(255, 255, 255, 0.05)',
+    },
+    todoContent: {
+        flexDirection: 'row',
+        alignItems: 'center',
+        flex: 1,
+    },
+    checkboxContainer: {
+        marginRight: 12,
+    },
+    checkbox: {
+        width: 24,
+        height: 24,
+        borderRadius: 8,
+        borderWidth: 2,
+        borderColor: '#818CF8',
+        justifyContent: 'center',
+        alignItems: 'center',
+    },
+    checkboxChecked: {
+        backgroundColor: '#818CF8',
+    },
+    todoText: {
+        color: '#F1F5F9',
+        fontSize: 16,
+        fontWeight: '500',
+    },
+    todoTextCompleted: {
+        textDecorationLine: 'line-through',
+        color: '#64748B',
+    },
+    editInput: {
+        flex: 1,
+        color: '#F1F5F9',
+        fontSize: 16,
+        fontWeight: '500',
+        padding: 0,
+        margin: 0,
+    },
+    actionButtons: {
+        flexDirection: 'row',
+        alignItems: 'center',
+        gap: 8,
+    },
+    actionButton: {
+        padding: 4,
+    },
+    emptyState: {
+        alignItems: 'center',
+        justifyContent: 'center',
+        marginTop: 100,
+    },
+    emptyText: {
+        color: '#F1F5F9',
+        fontSize: 20,
+        fontWeight: '700',
+        marginTop: 16,
+    },
+    emptySubtext: {
+        color: '#64748B',
+        fontSize: 14,
+        marginTop: 8,
+    },
+    inputWrapper: {
+        width: '100%',
+        flexDirection: 'row',
+        justifyContent: 'space-between',
+        alignItems: 'center',
+        paddingHorizontal: 24,
+        paddingBottom: 20,
+        paddingTop: 10,
+        backgroundColor: '#0F172A',
+    },
+    input: {
+        paddingVertical: 15,
+        paddingHorizontal: 20,
+        backgroundColor: '#1E293B',
+        borderRadius: 20,
+        borderColor: '#334155',
+        borderWidth: 1,
+        width: '80%',
+        color: '#F1F5F9',
+        fontSize: 16,
+    },
+    addWrapper: {
+        width: 56,
+        height: 56,
+        backgroundColor: '#818CF8',
+        borderRadius: 20,
+        justifyContent: 'center',
+        alignItems: 'center',
+        shadowColor: '#818CF8',
+        shadowOffset: { width: 0, height: 4 },
+        shadowOpacity: 0.3,
+        shadowRadius: 8,
+        elevation: 8,
+    },
+});

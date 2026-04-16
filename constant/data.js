@@ -15,6 +15,7 @@ export const CURRENCIES = [
     { code: 'ZAR', name: 'South African Rand', flag: '🇿🇦' },
     // { code: 'NGN', name: 'Nigerian Naira', flag: '🇳🇬' },
 ];
+export const STORAGE_KEY = '@todo_app_tasks';
 export const UNITS = [
     { key: 'mm', label: 'Millimeter', symbol: 'mm', toMeters: 0.001 },
     { key: 'cm', label: 'Centimeter', symbol: 'cm', toMeters: 0.01 },

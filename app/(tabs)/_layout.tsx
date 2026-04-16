@@ -71,6 +71,16 @@ const TabsLayout = () => {
                     tabBarActiveTintColor: '#818CF8',
                 }}
             />
+            <Tabs.Screen
+                name="todo"
+                options={{
+                    title: "Todo",
+                    tabBarIcon: ({ color, size }) => (
+                        <Ionicons name="list-outline" size={size} color={color} />
+                    ),
+                    tabBarActiveTintColor: '#818CF8',
+                }}
+            />
         </Tabs>
     );
 };
